@@ -1,0 +1,542 @@
+{
+  "2020:1": {
+    "victim": "Dr Reddy's Laboratories",
+    "decision": "Exclude",
+    "reason": "Pharmaceutical manufacturer, not a care provider",
+    "url": "https://www.moneycontrol.com/news/business/companies/cyber-attack-that-led-to-pause-in-worldwide-operations-was-ransomware-investigation-continues-dr-reddys-6028731.html",
+    "evidence": "### Cyber attack that led to pause in worldwide operations was ransomware, investigation continues: Dr Reddy's In a ransomware attack, the hackers breach the systems, install malware that encrypts a victim's files, then demand a ransom from the victim to restore access to the data. Dr Reddy's Labora",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.moneycontrol.com/news/business/companies/cyber-attack-that-led-to-pause-in-worldwide-operations-was-ransomware-investigation-continues-dr-reddys-6028731.html"
+  },
+  "2020:2": {
+    "victim": "Personal Touch Home Aides Inc.",
+    "decision": "Exclude",
+    "reason": "Ransomware affected EHR vendor Crossroads, not provider systems",
+    "url": "https://databreaches.net/2020/02/21/more-details-emerge-on-one-of-maze-teams-victims/",
+    "evidence": "### More details emerge on one of Maze Team’s victims – DataBreaches.Net On January 21 and January 31, this site reported on a ransomware attack by Maze Team on CrossroadsNet or Crossroads Technologies. It wasn’t even clear who was attacked, as one entity had no web site, and none of the Crossroads ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2020/02/21/more-details-emerge-on-one-of-maze-teams-victims/"
+  },
+  "2020:3": {
+    "victim": "Saint Francis Healthcare System",
+    "decision": "Exclude",
+    "reason": "Source reports 2019 ransomware incident; dataset 2020 date is later legal coverage",
+    "url": "https://databreaches.net/2020/11/04/hospital-patients-seek-ransomware-attack-settlement-approval/",
+    "evidence": "### Hospital, Patients Seek Ransomware Attack Settlement Approval – DataBreaches.Net Mary Anne Pazanowski reports: Saint Francis Healthcare System and the representatives of a class of over 90,000 patients is asking a federal court to approve the final settlement of a lawsuit growing out of a 2019 r",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2020/11/04/hospital-patients-seek-ransomware-attack-settlement-approval/"
+  },
+  "2020:4": {
+    "victim": "Sky Lakes Medical Center",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.skylakes.org/about-us/data-security-incident/",
+    "evidence": "### Cyber attack reportedly hits Sky Lakes Medical Center - KOBI-TV NBC5 / KOTI-TV NBC2 KLAMATH FALLS, Ore. – A local hospital was reportedly the victim of a cybercrime. Sky Lakes Medical Center in Klamath Falls serves tens of thousands of people in Southern Oregon and Northern California. On Octobe",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://kobi5.com/news/cyber-attack-reportedly-hits-sky-lakes-medical-center-139416/"
+  },
+  "2020:5": {
+    "victim": "Brookside Surgery Center",
+    "decision": "Exclude",
+    "reason": "Excluded: recorded source describes a different Brookside organization and 2019 attack; no qualifying 2020 Brookside Surgery Center ransomware established.",
+    "url": "https://www.hipaajournal.com/michigan-practice-forced-to-close-following-ransomware-attack/",
+    "evidence": "Reviewed public reporting; eligibility not established.",
+    "verification_note": "Revised after public-source eligibility review; do not treat as qualifying ransomware.",
+    "dataset_source_url": "https://detroit.cbslocal.com/2020/01/23/battle-creek-medical-center-data-hacked-and-held-for-ransom/"
+  },
+  "2020:6": {
+    "victim": "Dickingson County Healthcare System",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://databreaches.net/2020/10/20/mi-dickinson-county-healthcare-system-responding-to-malware-attack/",
+    "evidence": "### MI: Dickinson County Healthcare System responding to malware attack – DataBreaches.Net Alyssa Jawor reports: The Dickinson County Healthcare System is in the process of a confidential investigation and recovery after the hospital had a ransomware attack on Saturday. A written statement provided ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2020/10/20/mi-dickinson-county-healthcare-system-responding-to-malware-attack/"
+  },
+  "2020:7": {
+    "victim": "MultiCare",
+    "decision": "Exclude",
+    "reason": "Ransomware affected outside vendor Netgain",
+    "url": "https://www.beckershospitalreview.com/cybersecurity/ransomware-attack-exposed-info-of-210k-multicare-patients-providers-workers.html",
+    "evidence": "### Ransomware attack exposed info of 210K MultiCare patients, providers, workers Ransomware attack exposed info of 210K MultiCare patients, providers, workers More than 200,000 patients, providers and employees of Tacoma, Wash.-based Multicare began receiving notice that their personal info had bee",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.beckershospitalreview.com/cybersecurity/ransomware-attack-exposed-info-of-210k-multicare-patients-providers-workers.html"
+  },
+  "2020:8": {
+    "victim": "Valley Health System",
+    "decision": "Include",
+    "reason": "Public source supports ransomware-associated incident at healthcare delivery organization; Independent reporting documents REvil claim, exposed patient records, and provider acknowledgment of limited data theft; malware encryption not independently established.",
+    "url": "https://www.databreaches.net/wp-content/uploads/Without_Undue_Delay.pdf",
+    "evidence": "### Valley Health System recovering from ransomware attack while maintaining patient care – DataBreaches.Net Valley Health Systems (VHS) has joined the unfortunate ranks of health systems that have fallen prey to a ransomware attack. VHS provides primary and preventative care to approximately 75,000",
+    "verification_note": "Independent reporting documents REvil claim, exposed patient records, and provider acknowledgment of limited data theft; malware encryption not independently established.",
+    "dataset_source_url": "https://databreaches.net/2020/08/28/valley-health-system-recovering-from-ransomware-attack-while-maintaining-patient-care/"
+  },
+  "2020:9": {
+    "victim": "Laura Lynn",
+    "decision": "Exclude",
+    "reason": "Ransomware affected third-party Blackbaud fundraising vendor",
+    "url": "https://www.businesspost.ie/business/irish-charities-hit-in-global-ransomware-hack-attack-0f4bcd15",
+    "evidence": "### Irish charities hit in global ransomware hack attack | Business Post Laura Lynn, the children’s hospice, is among ten Irish charities that have been hit by an international ransomware hack in which the personal information of donors was stolen. Supporters were informed last week that their names",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.businesspost.ie/business/irish-charities-hit-in-global-ransomware-hack-attack-0f4bcd15"
+  },
+  "2020:10": {
+    "victim": "Miltenyi Biotec",
+    "decision": "Exclude",
+    "reason": "Biotechnology company, not care delivery",
+    "url": "https://www.bleepingcomputer.com/news/security/biotech-research-firm-miltenyi-biotec-hit-by-ransomware-data-leaked/",
+    "evidence": "### Biotech research firm Miltenyi Biotec hit by ransomware, data leaked Biomedical and clinical research company Miltenyi Biotec says that it has fully restored systems after a malware attack that took place last month and affected the firm's global IT infrastructure. Miltenyi Biotec's 2,500 employ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.bleepingcomputer.com/news/security/biotech-research-firm-miltenyi-biotec-hit-by-ransomware-data-leaked/"
+  },
+  "2020:11": {
+    "victim": "Samaritan Health",
+    "decision": "Exclude",
+    "reason": "Excluded: public reporting and hospital statements establish malware disruption, but not a confirmed ransomware incident.",
+    "url": "https://www.wwnytv.com/2020/08/19/after-malware-attack-samaritan-restores-main-computer-system/",
+    "evidence": "Reviewed public reporting; eligibility not established.",
+    "verification_note": "Revised after public-source eligibility review; do not treat as qualifying ransomware.",
+    "dataset_source_url": "https://www.beckershospitalreview.com/cybersecurity/new-york-health-system-clinics-still-offline-after-july-ransomware-attack-4-details.html"
+  },
+  "2020:12": {
+    "victim": "Alamance Skin Center",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://greensboro.com/business/a-cone-health-practice-in-alamance-county-lost-access-to-data-in-a-ransomware-attack/article_50756826-1ebe-11eb-8a33-d3988fef9dec.html",
+    "evidence": "### A Cone Health practice in Alamance County lost access to data in a ransomware attack, but said patient data was not taken | Business | greensboro.com GREENSBORO — Cone Health System said Wednesday one of its practices in Alamance County lost access to its patient data after a ransomware attack, ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://greensboro.com/business/a-cone-health-practice-in-alamance-county-lost-access-to-data-in-a-ransomware-attack/article_50756826-1ebe-11eb-8a33-d3988fef9dec.html"
+  },
+  "2021:1": {
+    "victim": "Spine & Disc Medical Center",
+    "decision": "Include",
+    "reason": "Public source supports ransomware-associated incident at healthcare delivery organization; Independent reporting documents Avaddon listing and leaked records; ransomware execution/encryption at practice not independently established.",
+    "url": "https://www.csidb.net/csidb/incidents/14d6d29e-edd8-451d-ad57-81d7bea5a918/",
+    "evidence": "### Phoenix chiropractic practice offline after ransomware attack – DataBreaches.Net Spine & Disc Medical Center in Phoenix, Arizona is a chiropractic practice. They have apparently been the victims of a ransomware attack by Avaddon threat actors, who added them to their leak site and dumped some da",
+    "verification_note": "Independent reporting documents Avaddon listing and leaked records; ransomware execution/encryption at practice not independently established.",
+    "dataset_source_url": "https://databreaches.net/2021/05/24/phoenix-chiropractic-practice-offline-after-ransomware-attack/"
+  },
+  "2021:2": {
+    "victim": "Suncoast Skin Solutions",
+    "decision": "Exclude",
+    "reason": "Source describes different healthcare organization; no evidence for named victim",
+    "url": "https://www.scmagazine.com/analysis/breach/patient-data-stolen-ahead-of-memorial-health-ransomware-attack-ehr-downtime",
+    "evidence": "### Patient data stolen ahead of Memorial Health ransomware attack, EHR downtime | SC Media Memorial Health System in Ohio has confirmed that threat actors accessed or acquired health information tied to about 216,000 patients prior to deploying a ransomware attack in August. On Aug. 14, the ransomw",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.scmagazine.com/analysis/breach/patient-data-stolen-ahead-of-memorial-health-ransomware-attack-ehr-downtime"
+  },
+  "2021:3": {
+    "victim": "Barlow Respiratory Hospital",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://databreaches.net/2021/09/11/barlow-respiratory-hospital-recovering-from-breach-but-may-have-a-long-incident-response-road-aheadbarlow-respiratory-hospital-recovering-from-breach-but-long-incident-response-road-ahead/",
+    "evidence": "### Barlow Respiratory Hospital recovering from breach but may have a long incident response road ahead – DataBreaches.Net Barlow Respiratory Hospital has locations in California, and given how COVID has so many respiratory complications, you would imagine that they have been incredibly busy this ye",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2021/09/11/barlow-respiratory-hospital-recovering-from-breach-but-may-have-a-long-incident-response-road-aheadbarlow-respiratory-hospital-recovering-from-breach-but-long-incident-response-road-ahead/"
+  },
+  "2021:4": {
+    "victim": "Harvard Eye Associates",
+    "decision": "Exclude",
+    "reason": "Outside IT/storage vendor attacked",
+    "url": "https://www.beckershospitalreview.com/cybersecurity/it-vendor-pays-ransom-to-recover-nearly-30-000-patients-data-stolen-from-california-clinic-surgery-center.html",
+    "evidence": "### IT vendor pays ransom to recover nearly 30,000 patients' data stolen from California clinic, surgery center IT vendor pays ransom to recover nearly 30,000 patients' data stolen from California clinic, surgery center Harvard Eye Associates and Alicia Surgery Center, both in Laguna Hills, Calif., ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.beckershospitalreview.com/cybersecurity/it-vendor-pays-ransom-to-recover-nearly-30-000-patients-data-stolen-from-california-clinic-surgery-center.html"
+  },
+  "2021:5": {
+    "victim": "Clinical Hospital No.1 CF Witting",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.stiripesurse.ro/attempted-crypto-ransomware-attack-on-witting-hospital-servers_1909419.html",
+    "evidence": "### Attempted crypto ransomware attack on Witting Hospital servers - Stiri pe surse - Cele mai noi stiri The Romanian Intelligence Service (SRI) announced today having investigated together with the National Cyber Security Incident Response Team CERT-RO and the Witting Bucharest Clinical Hospital a ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.stiripesurse.ro/attempted-crypto-ransomware-attack-on-witting-hospital-servers_1909419.html"
+  },
+  "2021:6": {
+    "victim": "Victory Health Partners",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.wkrg.com/mobile-county/ransomware-attack-comprises-patient-information-at-victory-health-partners-in-mobile/",
+    "evidence": "### Ransomware attack comprises patient information at Victory Health Partners in Mobile | WKRG MOBILE, Ala. (WKRG) — Victory Health Partners announced Nov. 2 that the medical clinic experienced a security breach in patients’ personal information. The incident occurred on Sept. 23 after a third-part",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.wkrg.com/mobile-county/ransomware-attack-comprises-patient-information-at-victory-health-partners-in-mobile/"
+  },
+  "2021:7": {
+    "victim": "Siegfried",
+    "decision": "Exclude",
+    "reason": "Pharmaceutical manufacturer, not care delivery",
+    "url": "https://databreaches.net/2021/05/24/ch-siegfried-affected-by-attack-on-its-it-systems/",
+    "evidence": "### Ch: Siegfried affected by attack on its IT systems – DataBreaches.Net Siegfried pharmaceutical published a statement on its web site on May 23: The Siegfried Group’s IT network has become the target of a malware attack. The company immediately initiated extensive measures to ensure the safety of",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2021/05/24/ch-siegfried-affected-by-attack-on-its-it-systems/"
+  },
+  "2021:8": {
+    "victim": "Altona Clinic",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://databreaches.net/2021/03/04/ransomware-attacks-of-two-more-medical-entities-disclosed-one-in-u-s-one-in-canada/",
+    "evidence": "### Ransomware attacks of two more medical entities disclosed: one in U.S., one in Canada – DataBreaches.Net It seems that every day, we learn of more ransomware attacks on healthcare entities. Here are two more. Arizona: Cochise Eye and Laser The most recent update to HHS’s public breach tool inclu",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2021/03/04/ransomware-attacks-of-two-more-medical-entities-disclosed-one-in-u-s-one-in-canada/"
+  },
+  "2021:9": {
+    "victim": "Memorial Health System",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.newsandsentinel.com/news/business/2021/08/memorial-health-system-experiences-ransomware-attack/",
+    "evidence": "### Memorial Health System experiences ransomware attack | News, Sports, Jobs - News and Sentinel Memorial Health System experiences ransomware attack MARIETTA — In the early hours of Sunday morning, Memorial Health System experienced an information technology security incident. “IT noticed irregula",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.newsandsentinel.com/news/business/2021/08/memorial-health-system-experiences-ransomware-attack/"
+  },
+  "2022:1": {
+    "victim": "Ascension St. Vincent's Coastal Cardiology",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.scmagazine.com/analysis/ransomware-attack-on-ascension-st-vincents-legacy-emr-spurs-breach-notice",
+    "evidence": "### Ransomware attack on Ascension St. Vincent’s legacy EMR spurs breach notice | SC Media A “security event” deployed against several legacy systems, including an electronic medical record (EMR), at Ascension St. Vincent’s Coastal Cardiology in Georgia has led to the possible compromise of personal",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.scmagazine.com/analysis/ransomware-attack-on-ascension-st-vincents-legacy-emr-spurs-breach-notice"
+  },
+  "2022:2": {
+    "victim": "Virginia Mason Franciscan Health",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.commonspirit.org/news-articles/commonspirit-update",
+    "evidence": "### CommonSpirit Hospital Chain Grappling With Ransomware Attack - WSJ PRO CommonSpirit Hospital Chain Grappling With Ransomware Attack Parts of the healthcare group took electronic patient records and portals offline after it disclosed the attack last week One of the largest hospital operators in t",
+    "verification_note": "CommonSpirit confirmed ransomware; Virginia Mason Franciscan Health reported affected systems and appointment changes",
+    "dataset_source_url": "https://www.wsj.com/articles/commonspirit-hospital-chain-grappling-with-ransomware-attack-11665686679"
+  },
+  "2022:3": {
+    "victim": "Colosseum Dental",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://databreaches.net/2022/08/07/more-than-100-dutch-dental-practices-closed-for-days-due-to-cyber-attack/",
+    "evidence": "### More than 100 Dutch dental practices closed for days due to cyber attack – DataBreaches.Net On August 5, RTL Nieuws reported: More than a hundred dental practices will be forced to keep their doors closed in the coming days. These are practices of Colosseum Dental Benelux, a large company with m",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2022/08/07/more-than-100-dutch-dental-practices-closed-for-days-due-to-cyber-attack/"
+  },
+  "2022:4": {
+    "victim": "Geisinger",
+    "decision": "Exclude",
+    "reason": "Outside printing/mailing vendor OneTouchPoint was attacked",
+    "url": "https://www.beckershospitalreview.com/cybersecurity/kaiser-permanente-geisinger-among-37-organizations-affected-by-vendor-ransomware-attack.html",
+    "evidence": "### Kaiser Permanente, Geisinger among 37 organizations affected by vendor ransomware attack Dozens of healthcare providers and health plans were affected by a data breach involving printing and mailing vendor OneTouchPoint. On April 28, OneTouchPoint discovered encrypted files on some of its comput",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.beckershospitalreview.com/cybersecurity/kaiser-permanente-geisinger-among-37-organizations-affected-by-vendor-ransomware-attack.html"
+  },
+  "2022:5": {
+    "victim": "Immanuel Medical Center",
+    "decision": "Exclude",
+    "reason": "Same CommonSpirit October 2022 ransomware event as earlier-ranked Virginia Mason Franciscan Health; avoid counting twice",
+    "url": "https://www.infosecurity-magazine.com/news/us-healthcare-giant-commonspirit/",
+    "evidence": "### US Healthcare Giant CommonSpirit Hit by Possible Ransomware - Infosecurity Magazine One of the largest non-profit healthcare providers in the US has been hit by a suspected ransomware attack which has already impacted multiple locations around the country. CommonSpirit claims to run over 1000 si",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.infosecurity-magazine.com/news/us-healthcare-giant-commonspirit/"
+  },
+  "2022:6": {
+    "victim": "Cheyenne Regional Medical Center",
+    "decision": "Exclude",
+    "reason": "Kronos workforce vendor incident from 2021",
+    "url": "https://www.wyomingnews.com/news/local_news/cheyenne-regional-payroll-impacted-by-ransomware-attack/article_93ec2ba9-91b8-57b8-a262-6a61c7a89ae7.html",
+    "evidence": "### Cheyenne Regional payroll impacted by ransomware attack | Local News | wyomingnews.com CHEYENNE – More than 2,000 employees were affected when the software that Cheyenne Regional Medical Center and its overall health system uses for timekeeping and processing payroll was targeted by a larger sca",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.wyomingnews.com/news/local_news/cheyenne-regional-payroll-impacted-by-ransomware-attack/article_93ec2ba9-91b8-57b8-a262-6a61c7a89ae7.html"
+  },
+  "2022:7": {
+    "victim": "Austin-Travis County EMS",
+    "decision": "Exclude",
+    "reason": "Kronos workforce vendor incident from 2021",
+    "url": "https://www.kxan.com/news/local/austin/impacts-still-felt-in-austin-weeks-after-payroll-company-hacked/",
+    "evidence": "### Kronos ransomware attack impacts in Austin AUSTIN (KXAN) — Problems still linger for some organizations weeks after Kronos fell victim to a ransomware attack. According to the timekeeping and payroll company’s website, it was made aware of the hack on Dec. 11. Systems were restored Jan. 22. An e",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.kxan.com/news/local/austin/impacts-still-felt-in-austin-weeks-after-payroll-company-hacked/"
+  },
+  "2022:8": {
+    "victim": "Medibank",
+    "decision": "Exclude",
+    "reason": "Health insurer, not care delivery",
+    "url": "https://news.yahoo.com/australias-medibank-says-normal-operations-224156056.html",
+    "evidence": "### Australia's Medibank says normal operations resume after ransomware attack Australia's Medibank says normal operations resume after ransomware attack (Reuters) - Australian health insurer Medibank Private Ltd said on Monday normal business operations had resumed after an attempted ransomware att",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://news.yahoo.com/australias-medibank-says-normal-operations-224156056.html"
+  },
+  "2022:9": {
+    "victim": "Aesthetic Dermatology Associates",
+    "decision": "Exclude",
+    "reason": "BianLian group claim plus confirmed breach, but no independent confirmation ransomware was deployed at provider",
+    "url": "http://databreaches.net/?p=100101",
+    "evidence": "### Aesthetic Dermatology Associates notifies patients of breach, but data already leaking on dark web – DataBreaches.Net If you say you are going to provide details of an incident, then DataBreaches believes that you should provide important details — like the fact that patient data has been leaked",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "http://databreaches.net/?p=100101"
+  },
+  "2022:10": {
+    "victim": "SERV Behavioral Health System",
+    "decision": "Exclude",
+    "reason": "Ransomware allegation not established by available source",
+    "url": "https://databreaches.net/2022/08/06/nj-serv-behavioral-health-system-remains-quiet-about-alleged-ransomware-attack-in-may/",
+    "evidence": "### NJ: SERV Behavioral Health System remains quiet about alleged ransomware attack in May – DataBreaches.Net SERV Behavioral Health System in New Jersey provides Social, Educational, Residential, and Vocational services to children and adults with adults and children trying to cope with serious men",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2022/08/06/nj-serv-behavioral-health-system-remains-quiet-about-alleged-ransomware-attack-in-may/"
+  },
+  "2022:11": {
+    "victim": "GHT Coeur Grand Est Hospitals and Health Care group",
+    "decision": "Exclude",
+    "reason": "Official hospital statement and national incident reporting establish intrusion/data theft, not ransomware",
+    "url": "https://databreaches.net/2022/04/25/new-york-dental-insurer-reports-phishing-incident-french-hospital-group-hit-in-ransomware-incident/",
+    "evidence": "### New York dental insurer reports phishing incident, French hospital group hit in ransomware incident – DataBreaches.Net Healthplex, Inc. in New York provides dental insurance plans. On November 24, 2021, an employee reportedly fell for a phishing attempt. As a result, the insurer notified 76,262 ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2022/04/25/new-york-dental-insurer-reports-phishing-incident-french-hospital-group-hit-in-ransomware-incident/"
+  },
+  "2022:12": {
+    "victim": "Avamere Health",
+    "decision": "Exclude",
+    "reason": "Third-party hosted-system incident; ransomware not established",
+    "url": "https://www.scmagazine.com/analysis/breach/326k-aetna-members-involved-in-mailing-vendor-ransomware-fallout",
+    "evidence": "### 326K Aetna members involved in mailing vendor ransomware fallout | SC Media Connecticut-based Aetna ACE recently notified 326,278 plan members that their data was possibly accessed during a ransomware attack against their printing and mailing vendor OneTouchPoint. OTP previously informed 30 heal",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.scmagazine.com/analysis/breach/326k-aetna-members-involved-in-mailing-vendor-ransomware-fallout"
+  },
+  "2022:13": {
+    "victim": "OakBend Medical Center",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://databreaches.net/2022/09/11/oakbend-medical-center-hit-by-ransomware-daixin-team-claims-responsibility/",
+    "evidence": "### OakBend Medical Center hit by ransomware; Daixin Team claims responsibility – DataBreaches.Net While many were looking forward to the Labor Day holiday weekend, the IT department at OakBend Medical Center learned they had been hit with a ransomware attack. The center is still trying to recover. ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2022/09/11/oakbend-medical-center-hit-by-ransomware-daixin-team-claims-responsibility/"
+  },
+  "2022:14": {
+    "victim": "Physiotherapy Board of New Zealand",
+    "decision": "Exclude",
+    "reason": "Professional regulatory board and outside vendor attack, not care delivery",
+    "url": "https://therecord.media/multiple-government-departments-in-new-zealand-affected-by-ransomware-attack-on-it-provider/",
+    "evidence": "### Multiple government departments in New Zealand affected by ransomware attack on IT provider | The Record from Recorded Future News Multiple government departments in New Zealand affected by ransomware attack on IT provider A ransomware attack on Mercury IT, a widely used managed service provider",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://therecord.media/multiple-government-departments-in-new-zealand-affected-by-ransomware-attack-on-it-provider/"
+  },
+  "2022:15": {
+    "victim": "Associated Eye Care Partners",
+    "decision": "Exclude",
+    "reason": "Netgain vendor incident from 2020",
+    "url": "https://databreaches.net/2022/07/09/associated-eye-care-partners-llc-discloses-vendor-breach-can-you-guess-which-vendor/",
+    "evidence": "### Associated Eye Care Partners, LLC discloses vendor breach. Can you guess which vendor? – DataBreaches.Net One of the breach notices that showed up in routine searches this morning was from Associated Eye Care Partners, LLC (“AEC”). The first sentence of the notification letter was: We are contac",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2022/07/09/associated-eye-care-partners-llc-discloses-vendor-breach-can-you-guess-which-vendor/"
+  },
+  "2022:16": {
+    "victim": "Yuma Regional Medical Center",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.yumasun.com/news/yrmc-returning-to-normal-after-ransomware-attack/article_6c40562c-d963-11ec-918e-bffc4dab1fef.html",
+    "evidence": "### YRMC returning to normal after ransomware attack | News | yumasun.com After a cyberattack late last month, Yuma Regional Medical Center is returning to normal operations. The organization, which includes the main hospital campus in Yuma and several facilities across the county, shut down all net",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.yumasun.com/news/yrmc-returning-to-normal-after-ransomware-attack/article_6c40562c-d963-11ec-918e-bffc4dab1fef.html"
+  },
+  "2022:17": {
+    "victim": "Santa Fe Radiology",
+    "decision": "Exclude",
+    "reason": "Ransomware affected outside contractor, not radiology provider",
+    "url": "https://www.santafenewmexican.com/news/local_news/santa-fe-imaging-santa-fe-radiology-patients-victims-of-ransomware-attack/article_4a3a2608-1341-11ed-8097-d39b312f28b8.html",
+    "evidence": "### Santa Fe Imaging, Santa Fe Radiology patients victims of ransomware attack | Local News | santafenewmexican.com Patients of Santa Fe Imaging, Santa Fe Radiology and several other New Mexico health care providers affected by a Feb. 26 ransomware attack on a third-party contractor should have rece",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.santafenewmexican.com/news/local_news/santa-fe-imaging-santa-fe-radiology-patients-victims-of-ransomware-attack/article_4a3a2608-1341-11ed-8097-d39b312f28b8.html"
+  },
+  "2022:18": {
+    "victim": "Hôpital Pierre Rouquès – Les Bluets",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "http://databreaches.net/?p=100211",
+    "evidence": "### French maternity hospital hit by ransomware attack by Vice Society; attackers claim to have 150 GB of files – DataBreaches.Net Le Journal du Dimanche reports that a private maternity hospital in France, Hôpital Pierre Rouquès – Les Bluets was the victim of a cyberattack by Vice Society on Octobe",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "http://databreaches.net/?p=100211"
+  },
+  "2023:1": {
+    "victim": "Varian Medical Systems",
+    "decision": "Exclude",
+    "reason": "Medical technology manufacturer, not care delivery",
+    "url": "https://techmonitor.ai/technology/cybersecurity/lockbit-posts-siemens-company-varian-to-its-victim-blog",
+    "evidence": "### LockBit posts Siemens company Varian to its victim blog Ransomware gang LockBit has announced its intention to leak private medical data belonging to cancer patients after allegedly hacking Varian Medical Systems, a healthcare firm that provides software for oncology applications. According to t",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://techmonitor.ai/technology/cybersecurity/lockbit-posts-siemens-company-varian-to-its-victim-blog"
+  },
+  "2023:2": {
+    "victim": "Tallahassee Memorial Healthcare",
+    "decision": "Exclude",
+    "reason": "Hospital confirms IT incident but has not established ransomware; contemporaneous accounts say possible/apparent",
+    "url": "https://databreaches.net/2023/02/03/fl-tallahassee-memorial-hospital-victim-of-suspected-ransomware-attack/",
+    "evidence": "### FL: Tallahassee Memorial hospital victim of suspected ransomware attack – DataBreaches.Net Peter Schorsch reports: Tallahassee Memorial HealthCare is postponing all non-emergency patient procedures as officials manage an Information Technology security issue that occurred late Thursday night, ac",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2023/02/03/fl-tallahassee-memorial-hospital-victim-of-suspected-ransomware-attack/"
+  },
+  "2023:3": {
+    "victim": "TransForm Shared Service Organization",
+    "decision": "Exclude",
+    "reason": "Shared IT services provider, not a care delivery organization",
+    "url": "https://www.iheartradio.ca/am800/news/wrh-moving-some-cancer-care-patients-to-other-hospital-following-ransomware-attack-1.20436216",
+    "evidence": "### WRH moving some cancer care patients to other hospital following ransomware attack WRH moving some cancer care patients to other hospital following ransomware attack Windsor Regional Hospital is working with other healthcare centers in Ontario to provide cancer care in the wake of a ransomware a",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.iheartradio.ca/am800/news/wrh-moving-some-cancer-care-patients-to-other-hospital-following-ransomware-attack-1.20436216"
+  },
+  "2023:4": {
+    "victim": "Manchester Memorial and Rockville General Hospital",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.delcotimes.com/2023/08/04/crozer-hospitals-hit-by-ransomeware-attack/",
+    "evidence": "### Crozer hospitals hit by ransomeware Crozer hospitals were hit by a ransomware attack Thursday. In a statement, Lori Bookbinder, a spokesperson for the hospital system said this Friday: “We experienced a ransomware attack that was Prospect-wide and we have experts evaluating the situation. There ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.delcotimes.com/2023/08/04/crozer-hospitals-hit-by-ransomeware-attack/"
+  },
+  "2023:5": {
+    "victim": "Republican Vilnius Psychiatric Hospital",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://thedpo.eu/en/decisions/3253351a-932d-48b8-9423-6ba16f5e6fe0",
+    "evidence": "### Two more attacks involving sensitive data: a plastic surgery center in Brazil and a psychiatric hospital in Lithuania – DataBreaches.Net Although it’s impossible for DataBreaches to really monitor for attacks on medical entities around the world, here are two non-U.S. ones recently spotted that ",
+    "verification_note": "Regulatory decision summary confirms encrypted systems and interruption of radiology services",
+    "dataset_source_url": "https://databreaches.net/2023/08/19/two-more-attacks-involving-sensitive-data-a-plastic-surgery-center-in-brazil-and-a-psychiatric-hospital-in-lithuania/"
+  },
+  "2023:6": {
+    "victim": "Fallon Ambulance Services",
+    "decision": "Exclude",
+    "reason": "Company stopped care delivery before 2023 archived-data attack",
+    "url": "https://cybernews.com/news/transformative-fallon-attack-exposed-million/",
+    "evidence": "### Nearly a million people exposed after ambulance service attack | Cybernews Fallon Ambulance Services, a now-defunct subsidiary of Transformative Healthcare, has suffered a ransomware attack, exposing nearly a million people. Transformative has reached out to Fallon’s customers over a data breach",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://cybernews.com/news/transformative-fallon-attack-exposed-million/"
+  },
+  "2023:7": {
+    "victim": "Eye Center of Northern Colorado",
+    "decision": "Exclude",
+    "reason": "Outside vendor Panorama Eyecare was attacked",
+    "url": "http://databreaches.net/?p=106322",
+    "evidence": "### Another business associate attack results in theft of patient data — Panorama Eyecare – DataBreaches.Net Panorama Eyecare in Colorado is a physician-owned firm providing business associate services to vision care providers: Earlier today, the firm was added to LockBit’s leak site with a claim th",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "http://databreaches.net/?p=106322"
+  },
+  "2023:8": {
+    "victim": "Hawaii Medical Service Association",
+    "decision": "Exclude",
+    "reason": "Health insurer, not care delivery; source is unrelated",
+    "url": "https://www.hipaajournal.com/236000-fairfax-oral-and-maxillofacial-surgery-ransomware-attack/",
+    "evidence": "### 236,000 Individuals Affected by Fairfax Oral and Maxillofacial Surgery Ransomware Attack 236,000 Individuals Affected by Fairfax Oral and Maxillofacial Surgery Ransomware Attack Fairfax Oral and Maxillofacial Surgery in Virginia has confirmed that the protected health information of up to 235,93",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.hipaajournal.com/236000-fairfax-oral-and-maxillofacial-surgery-ransomware-attack/"
+  },
+  "2023:9": {
+    "victim": "Hampton-Newport News CSB",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.hnncsb.org/public-notification",
+    "evidence": "### The big bad BlackCat tries to bully Hampton-Newport News CSB. Shame on BlackCat. – DataBreaches.Net Hampton-Newport News CSB was recently added to AlphV’s leak site with a message about how they had stolen over 800 GB of sensitive data. “Appoint a responsible person to negotiate and let’s get do",
+    "verification_note": "Provider confirmed ransomware in its own notification",
+    "dataset_source_url": "http://databreaches.net/?p=109294"
+  },
+  "2023:10": {
+    "victim": "Methodist Family Health",
+    "decision": "Exclude",
+    "reason": "AvosLocker leak-site claim and breach report, but no independent confirmation of ransomware at provider",
+    "url": "https://databreaches.net/2023/05/11/methodist-family-health-discloses-breach-potentially-involving-sensitive-info-on-children/",
+    "evidence": "### Methodist Family Health discloses breach potentially involving sensitive info on children – DataBreaches.Net On May 3, Methodist Family Health (MFH) in Arkansas notified HHS that 5,259 patients were affected by a breach. On their website, MFH posted a notice on the same day. It begins: Methodist",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2023/05/11/methodist-family-health-discloses-breach-potentially-involving-sensitive-info-on-children/"
+  },
+  "2023:11": {
+    "victim": "Fredericksburg Foot & Ankle Center",
+    "decision": "Exclude",
+    "reason": "Cybersecurity incident, ransomware not established",
+    "url": "https://databreaches.net/2023/10/27/six-months-after-data-security-incident-fredericksburg-foot-ankle-center-notifies-patients/",
+    "evidence": "### Six months after data security incident, Fredericksburg Foot & Ankle Center notifies patients (1) – DataBreaches.Net On October 24, the Fredericksburg Foot & Ankle Center (FFAC) in Virginia began mailing breach notification letters to almost 15,000 patients affected by a cyberattack. The letter’",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://databreaches.net/2023/10/27/six-months-after-data-security-incident-fredericksburg-foot-ankle-center-notifies-patients/"
+  },
+  "2023:12": {
+    "victim": "Katholische Hospitalvereinigung Ostwestfalen",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.bleepingcomputer.com/news/security/lockbit-ransomware-disrupts-emergency-care-at-german-hospitals/amp/",
+    "evidence": "### Lockbit ransomware disrupts emergency care at German hospitals German hospital network Katholische Hospitalvereinigung Ostwestfalen (KHO) has confirmed that recent service disruptions at three hospitals were caused by a Lockbit ransomware attack. The attack occurred on Saturday in the early morn",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.bleepingcomputer.com/news/security/lockbit-ransomware-disrupts-emergency-care-at-german-hospitals/amp/"
+  },
+  "2023:13": {
+    "victim": "Waterbury Health",
+    "decision": "Exclude",
+    "reason": "Same Prospect Medical Holdings August 2023 ransomware event already represented by rank 4",
+    "url": "https://www.scmagazine.com/news/ransomware-attack-on-prospect-medical-holdings-takes-down-hospital-systems-in-4-states",
+    "evidence": "### Ransomware attack on Prospect Medical Holdings takes down hospital systems in 4 states | SC Media A ransomware attack late last week on Los Angeles-based Prospect Medical Holdings spread to hospitals in at least four other states before the healthcare group took its systems offline to prevent an",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.scmagazine.com/news/ransomware-attack-on-prospect-medical-holdings-takes-down-hospital-systems-in-4-states"
+  },
+  "2023:14": {
+    "victim": "Proliance Surgeons",
+    "decision": "Include",
+    "reason": "Public source supports ransomware-associated incident at healthcare delivery organization; Provider confirms encrypted files and data theft; subsequent trade reporting describes case as ransomware, although provider notice did not explicitly use that term.",
+    "url": "https://www.beckersasc.com/asc-news/proliance-surgeons-to-pay-4-45m-to-settle-ransomware-class-action-lawsuit/",
+    "evidence": "### Proliance Surgeons notifying 437,392 patients after ransomware attack earlier this year – DataBreaches.Net On November 17, Proliance Surgeons notified HHS that 437,392 patients were affected by a breach. An undated notice on their website explains that it was a ransomware attack in which files a",
+    "verification_note": "Provider confirms encrypted files and data theft; subsequent trade reporting describes case as ransomware, although provider notice did not explicitly use that term.",
+    "dataset_source_url": "http://databreaches.net/?p=109521"
+  },
+  "2023:15": {
+    "victim": "Michael Garron Hospital",
+    "decision": "Exclude",
+    "reason": "Hospital confirmed exfiltration, but ransomware not established in available account",
+    "url": "https://www.itbusiness.ca/news/ontario-government-still-silent-after-hospital-ransomware-attacks/126591",
+    "evidence": "### Ontario government still silent after hospital ransomware attacks | IT Business Six days after being asked for comment, the government of Ontario is still considering a public response to recent cyber attacks on hospitals in the province. Last week, an IT World Canada reporter asked for comment ",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.itbusiness.ca/news/ontario-government-still-silent-after-hospital-ransomware-attacks/126591"
+  },
+  "2023:16": {
+    "victim": "Arizona Liver Health",
+    "decision": "Exclude",
+    "reason": "Attached source concerns Atlantic General Hospital, not named Arizona Liver Health",
+    "url": "https://www.scmagazine.com/analysis/breach/maryland-hospital-facing-outages-after-significant-ransomware-attack",
+    "evidence": "### Maryland hospital facing outages after ‘significant’ ransomware attack | SC Media Atlantic General Hospital in Maryland is experiencing network disruptions and outages after a significant ransomware attack deployed this weekend, according to local news outlet WMDT47. The ongoing outages have cau",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://www.scmagazine.com/analysis/breach/maryland-hospital-facing-outages-after-significant-ransomware-attack"
+  },
+  "2023:17": {
+    "victim": "Heart of Texas Behavioral Health Network",
+    "decision": "Exclude",
+    "reason": "Data breach reported; ransomware not established",
+    "url": "https://beyondmachines.net/event_details/mental-health-network-heart-of-texas-behavioral-health-reports-data-breach-9-0-g-n-u",
+    "evidence": "### Mental health network Heart of Texas Behavioral Health reports data breach Mental health network Heart of Texas Behavioral Health reports data breach Learn More The Heart of Texas Behavioral Health Network is alerting its current and former patients about a potential breach of their medical priv",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "https://beyondmachines.net/event_details/mental-health-network-heart-of-texas-behavioral-health-reports-data-breach-9-0-g-n-u"
+  },
+  "2023:18": {
+    "victim": "Garn Mason Orthodontics",
+    "decision": "Exclude",
+    "reason": "Ransomware-group listing alone; no independent confirmation of attack",
+    "url": "http://databreaches.net/?p=108096",
+    "evidence": "### And yet more victims in the U.S. medical sector – DataBreaches.Net Earlier today, DataBreaches provided a small update on U.S. medical entities recently attacked or leaked by AlphV (BlackCat). Other groups also continue to attack health care entities. Here are a few: Monti added Cascade Family D",
+    "verification_note": "Source reviewed for healthcare delivery and ransomware eligibility; service/recovery coding is a separate phase",
+    "dataset_source_url": "http://databreaches.net/?p=108096"
+  },
+  "2023:19": {
+    "victim": "Fairfax Oral and Maxillofacial Surgery",
+    "decision": "Include",
+    "reason": "Public source identifies ransomware at healthcare delivery organization; selected in SHA-256 order",
+    "url": "https://www.maine.gov/ag/attachments/985235c7-cb95-4be2-8792-a1252b4f8318/83ccde19-72d2-49ab-abec-7d93008b018e/635b9b86-a14e-43a7-bc03-d9c26e485f8d/Fairfax%20-%20Template%20A%20-%201YR%20Adult%20CM.pdf",
+    "evidence": "### 236,000 Individuals Affected by Fairfax Oral and Maxillofacial Surgery Ransomware Attack 236,000 Individuals Affected by Fairfax Oral and Maxillofacial Surgery Ransomware Attack Fairfax Oral and Maxillofacial Surgery in Virginia has confirmed that the protected health information of up to 235,93",
+    "verification_note": "Provider notification confirms file encryption May 16, 2023",
+    "dataset_source_url": "https://www.hipaajournal.com/236000-fairfax-oral-and-maxillofacial-surgery-ransomware-attack/"
+  },
+  "2020:13": {
+    "victim": "Dyras Dental",
+    "decision": "Include",
+    "reason": "Egregor ransomware group listing independently investigated; journalist examined leaked practice data. Ransomware activity reported, but provider did not confirm encryption or operational effects.",
+    "url": "https://www.sellingsimplifiedinsights.asia/asset/IT-Backup-%26-Security/2021-State-of-Malware-Report-Final.pdf",
+    "evidence": "Independent report of Egregor leak and patient data; not provider-confirmed encryption.",
+    "verification_note": "Independent report of Egregor leak and patient data; not provider-confirmed encryption.",
+    "dataset_source_url": "https://databreaches.net/2020/12/04/update-on-dyras-dental-ransomware-attack/"
+  },
+  "2020:14": {
+    "victim": "Jordan Health Center",
+    "decision": "Include",
+    "reason": "Contemporary local news directly reports a ransomware attack at an operating community health provider.",
+    "url": "https://www.wxxinews.org/health/2020-02-27/jordan-health-hit-by-ransomware-attack",
+    "evidence": "Contemporary report confirms ransomware and manual workflows.",
+    "verification_note": "Contemporary report confirms ransomware and manual workflows.",
+    "dataset_source_url": "https://databreaches.net/2020/02/27/ny-ransomware-attack-on-jordan-health-causes-computer-shutdown/"
+  }
+}
