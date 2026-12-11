@@ -1,0 +1,10 @@
+Rules,Category,Definition,When Used
+Status Report 1,Present,States that an event is occurring in a verified primary or secondary source.,Requires to be backed by a verified source URL and exact word-for-word supporting quote.
+Status Report 2,Absent,Explicitly recorded in a verified source as not occurring or unaffected.,Only used if a source confirms that operations or care continued normally.
+Status Report 3,Not Reported (NR),Unstated in public recording. ,This is strictly separated from Absent so that unstated details are not counted as zero disruption.
+Identifiers,"UUID, Victim, Year, Date, Attacker","Determines the dataset UUID, the victim healthcare entity, the incident year and date, and the attributed ransomware variant.",Use when many articles are filtered strictly to claims attributable to the target healthcare entity.
+Label 1,Affected Services,"When IT infrastructure is encrypted, compromised, or taken offline.","This includes legacy or inactive servers, even if the main clinical server is still online."
+Label 2,Care Delivery Effects,When downstream clinical disruptions affect patients.,"Separated from IT infrastructure being compromised, server shutdowns are not coded as clinic closures unless patient care has halted."
+Label 3,Workarounds,Operations that are deployed to maintain patient care during IT outages.,"Asking patients to bring verification, which includes physical medication and insurance IDs, while the clinics stay open is counted as a workaround and care effect."
+Label 4,Recovery Milestones,"Happens after the containment response. This is where the ransom decision is made: paid, refused, or not reported. Clinical care Resumes under downtime. IT server restoration also occurs. ",Crucial to separate the clinical care resumption on downtime workloads from a full backend server or network restoration.
+Verification Fields,Source URL and Supporting Text,The direct link to the verified source and a copied portion from the article.,Important for every article labeled present or absent to ensure full consistency.

@@ -1,0 +1,14 @@
+Field,Reported,Reported absent,Not reported (NR),% NR,,,
+Affected services,22,0,2,8%,,,
+Care-delivery effects,11,6,7,29%,,,
+Workarounds,10,1,13,54%,,,
+Attacker group named,11,0,13,54%,,,
+Care continued / resumed,10,0,14,58%,,,
+Continuing limitations,8,0,16,67%,,,
+IT restoration,4,0,20,83%,,,
+Ransom decision,4,0,20,83%,,,
+,,,,,,Key Patterns,The Finding Across the 24 Incidents
+,,,,,,Early Disruption vs. Late Recovery Drop-Off,"The immediate IT impacts have been reported in 92% of the cases, with only 8% not reported for the affected services. Post-incident milestones have dropped sharply, and IT restoration timelines and ransom decisions are missing in 83% of cases (20 of 24 incidents)."
+,,,,,,Workarounds & Care Continunity,"Half of the public disclosures have omitted the operational recovery details, as workarounds were missing in 54% of the cases (13 out of 24) and the care resumption had been missing in 58% (14 out of 24). This is due to facilities rarely issuing follow-up updates once the systems are back online."
+,,,,,,Breach Notices vs Hospital Reportings,"The smaller outpatient practices have relied on the brief statutory breach letters that could confirm data exposure while leaving the clinical impact, workarounds, and recovery unstated."
+,,,,,,Not Reported vs Absent Confirmed,"Of the 24 incidents shown, only seven cells are confirmed as absent. Six of them are under care delivery effect, and one is under workarounds. This confirms why separating not reported and NR from absent avoids treating the silence as zero disruption."
