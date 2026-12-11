@@ -1,4 +1,4 @@
-# Healthcare ransomware incident selection — reviewed handoff
+# Healthcare Ransomware Disruption and Recovery Analysis. — reviewed handoff
 
 This folder contains a reproducible selection of 24 healthcare ransomware-related incidents from Ransomware Decade v1.0.0 for 2020–2023.
 
