@@ -22,3 +22,7 @@ The script creates `final_24.csv`, `exclusion_log.csv`, and `selection_audit.csv
 ## Selection rules
 
 Filter to Healthcare, incident dates 2020–2023, rank by SHA-256 of UUID separately within each year, and select six eligible care-delivery incidents per year. Exclusions and replacements are recorded in `decision.json`.
+
+## Analysis and report files
+- Final Analysis Report (...) files – the group's final workbook, one file per tab: coding guide, all 24 coded incidents with sources, double coding, comparison and agreed decisions, service analysis, workaround & recovery analysis, reporting gaps
+- ACM_Report.pdf – final project report
