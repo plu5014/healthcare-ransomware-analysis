@@ -1,0 +1,42 @@
+Reporting Gaps: what public reports leave out (24 incidents),,,,,,,,,,
+"P = reported, A = reported absent, NR = not reported. Coded from Combined 24 with the agreed cross-check decisions. Summary below updates from these codes.",,,,,,,,,,
+,,,,,,,,,,
+Incident,Year,Attacker group named,Affected services,Care delivery effects,Workarounds,Care continued / resumed,IT restoration,Continuing limitations,Ransom decision,Notes
+Sky Lakes Medical Center,2020,NR,P,P,NR,P,NR,NR,NR,
+Dickinson County Healthcare System,2020,NR,P,A,P,P,NR,NR,NR,
+Valley Health System,2020,P,P,A,P,P,NR,P,NR,
+Alamance Skin Center (Cone Health),2020,NR,P,P,P,NR,P,P,NR,IT restoration: Reported outcome: encrypted data could not be recovered.
+Dyras Dental,2020,P,NR,NR,NR,NR,NR,NR,NR,
+Jordan Health Center,2020,NR,P,A,P,P,P,P,P,"IT restoration: Dated: main network back online by Mar 13, 2020."
+Spine & Disc Medical Center,2021,P,P,NR,NR,NR,NR,NR,NR,
+Barlow Respiratory Hospital,2021,P,NR,A,NR,P,NR,NR,NR,
+Clinical Hospital No. 1 CF Witting,2021,P,P,A,P,P,NR,NR,P,
+Victory Health Partners,2021,NR,P,NR,NR,NR,NR,NR,NR,
+Altona Clinic,2021,NR,P,P,NR,NR,NR,P,NR,"Care continued / resumed: Only a planned reopening date (Mar 3, 2021) is reported, so NR."
+Memorial Health System,2021,NR,P,P,P,NR,NR,NR,NR,
+Ascension St. Vincent's Coastal Cardiology,2022,NR,P,A,A,P,P,P,NR,"Workarounds: Source text says workarounds were not needed because the active EMR stayed online, so coded Absent.; IT restoration: Reported outcome: encrypted legacy files unreadable."
+Virginia Mason Franciscan Health,2022,NR,P,P,NR,NR,P,NR,NR,"IT restoration: Dated: EHR access restored Oct 17-18, 2022 (partial)."
+Colosseum Dental,2022,P,P,P,NR,NR,NR,NR,P,"Attacker group named: Agreed cross-check: LV ransomware reported as the variant; attacker identity NR.; Workarounds: Agreed cross-check: external emergency referrals coded under care effects, so workarounds NR.; Care continued / resumed: Agreed cross-check: 'most will be open again this week' is a forecast, so resumption NR.; IT restoration: Agreed cross-check: technical restoration NR."
+OakBend Medical Center,2022,P,P,NR,P,NR,NR,NR,NR,
+Yuma Regional Medical Center,2022,NR,P,P,P,P,NR,P,NR,IT restoration: Agreed cross-check: no quote establishes when or which systems were restored.
+Hôpital Pierre Rouquès – Les Bluets,2022,P,P,P,P,NR,NR,NR,NR,
+Manchester Memorial / Rockville General,2023,NR,P,P,NR,P,NR,P,NR,"Workarounds: Agreed cross-check: ambulance diversion is a care effect, not a workaround."
+Republican Vilnius Psychiatric Hospital,2023,P,P,P,NR,NR,NR,NR,P,
+Hampton-Newport News CSB,2023,P,P,NR,NR,NR,NR,NR,NR,
+KHO (3 German hospitals),2023,P,P,P,P,P,NR,P,NR,"IT restoration: Partial backup restoration only; full restoration NR as of Jan 5, 2024."
+Proliance Surgeons,2023,NR,P,NR,NR,NR,NR,NR,NR,
+Fairfax Oral and Maxillofacial Surgery,2023,NR,P,NR,NR,NR,NR,NR,NR,
+,,,,,,,,,,
+,,,,,,,,,,
+Summary: how often each field is reported (n = 24),,,,,,,,,,
+Field,Reported (P),Reported absent (A),Not reported (NR),Total,% NR,,,,,
+Attacker group named,11,0,13,24,54%,,,,,
+Affected services,22,0,2,24,8%,,,,,
+Care delivery effects,11,6,7,24,29%,,,,,
+Workarounds,10,1,13,24,54%,,,,,
+Care continued / resumed,10,0,14,24,58%,,,,,
+IT restoration,4,0,20,24,83%,,,,,
+Continuing limitations,8,0,16,24,67%,,,,,
+Ransom decision,4,0,20,24,83%,,,,,
+,,,,,,,,,,
+"IT restoration reported with a date: 2 (Jordan Health Center, Mar 13, 2020; Virginia Mason Franciscan Health, Oct 17-18, 2022)",,,,,,,,,,
